@@ -1,14 +1,16 @@
 import art
 import random
 
-#print(art.logo)
+#All printing messages with an input from user for selecting difficulty level:
+print(art.logo)
 print("Welcome to the Number Guessing Game!\nI'm thinking of a number between 1 and 100.")
 difficulty_level = input("Choose a difficulty. Type 'easy' or 'hard': ")
 
-#added level of the game, number to be gussed:
+#added number of attempts based on the level, number to be gussed:
 num_of_attempts = 10
 num_to_be_guessed = random.randint(1,100)
 
+#NUM OF ATTEMPTS AND THE CONDITION OF THE GAME:
 def game_logic():
     global num_of_attempts
     print(f"you have {num_of_attempts} attempts remaining to guess the number.")
@@ -30,7 +32,8 @@ def game_logic():
             break
         elif guess != num_to_be_guessed and num_of_attempts < 1:
             print("You've run out of guesses. Refresh the page to run again.")
-                    
+
+#Selection of the game level:                    
 def game_easy_or_hard(level):
     global num_of_attempts
     if level == "easy":
@@ -39,8 +42,7 @@ def game_easy_or_hard(level):
         num_of_attempts = num_of_attempts - 5
         game_logic()
         
-    
-
+#Showing the number in order to check if it works properly and Calling the function:
 print(num_to_be_guessed)
 game_easy_or_hard(difficulty_level)
                 
