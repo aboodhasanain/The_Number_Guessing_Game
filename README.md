@@ -1,4 +1,4 @@
-# 🎯 The Number Guessing Game
+# The Number Guessing Game
 
 ```
   / _ \_   _  ___  ___ ___  /__   \ |__   ___    /\ \ \_   _ _ __ ___ | |__   ___ _ __ 
@@ -7,52 +7,33 @@
 \____/ \__,_|\___||___/___/  \/   |_| |_|\___| \_\ \/  \__,_|_| |_| |_|_.__/ \___|_| 
 ```
 
-A simple command-line game written in Python. The computer picks a random number between **1 and 100**, and you try to guess it before you run out of attempts.
+A command-line number guessing game made with Python. The computer picks a random number between 1 and 100 and you have to guess it before you run out of attempts. After every wrong guess the game tells you if your guess was too high or too low.
 
-## ✨ Features
+## Difficulty Levels
 
-- 🎲 A random number between 1 and 100 every game
-- 🔼🔽 A "Too high" or "Too low" hint after every wrong guess
-- 🧮 Shows how many attempts you have left
-- ⚙️ Two difficulty levels:
+- Easy: 10 attempts
+- Hard: 5 attempts
 
-| Level | Attempts |
-|-------|----------|
-| Easy  | 10       |
-| Hard  | 5        |
+## Requirements
 
-## 🚀 Getting Started
+Python 3.6 or newer. No extra libraries are needed, the game only uses the built-in `random` module.
 
-### Requirements
-- Python 3.6 or newer
-- No extra libraries needed (it only uses Python's built-in `random` module)
+## How to Run
 
-### Run the game
-```bash
+```
 git clone https://github.com/aboodhasanain/The_Number_Guessing_Game.git
 cd The_Number_Guessing_Game
 python main.py
 ```
 
-## 🎮 How to Play
+## How to Play
 
-1. Start the game and choose a difficulty by typing `easy` or `hard`.
-2. Type your guess (a whole number from 1 to 100).
-3. The game tells you whether your guess is too high or too low.
+1. Type `easy` or `hard` to choose the difficulty.
+2. Enter a number between 1 and 100.
+3. The game tells you if your guess is too high or too low.
 4. Keep guessing until you find the number or run out of attempts.
 
-## 📁 Project Structure
+## Files
 
-```
-The_Number_Guessing_Game/
-├── main.py   # Game logic: difficulty selection, guessing loop, and hints
-└── art.py    # ASCII art logo shown when the game starts
-```
-
-## 🛠️ Built With
-
-- **Python**: `random`, `while` loops, conditionals, functions, and global variables
-
-## 👤 Author
-
-**aboodhasanain**: [GitHub Profile](https://github.com/aboodhasanain)
+- `main.py` - the game logic (difficulty selection, guessing loop and hints)
+- `art.py` - the ASCII art logo shown at the start of the game
